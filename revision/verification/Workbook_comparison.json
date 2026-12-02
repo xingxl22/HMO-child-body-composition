@@ -1,0 +1,42 @@
+[
+  {
+    "model": "Model1",
+    "rows": 210,
+    "max_abs_error": 0.0
+  },
+  {
+    "model": "Model1_matched",
+    "rows": 210,
+    "max_abs_error": 0.0
+  },
+  {
+    "model": "Model2",
+    "rows": 210,
+    "max_abs_error": 0.0
+  },
+  {
+    "model": "Model2_bfeeding",
+    "rows": 210,
+    "max_abs_error": 0.0
+  },
+  {
+    "model": "Model2_feeding",
+    "rows": 210,
+    "max_abs_error": 0.0
+  },
+  {
+    "model": "Model2_repeated",
+    "rows": 210,
+    "max_abs_error": 0.0
+  },
+  {
+    "model": "Model2_secretor",
+    "rows": 30,
+    "max_abs_error": 0.0
+  },
+  {
+    "model": "Model2_LOQ",
+    "rows": 210,
+    "max_abs_error": 0.0
+  }
+]

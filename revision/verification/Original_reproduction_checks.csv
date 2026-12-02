@@ -1,0 +1,14 @@
+﻿check,max_abs_error,passed
+Original 630 stages: beta,1.7541523789077473e-14,True
+Original 630 stages: se_HC3,6.439293542825908e-15,True
+Original 630 stages: ci_low,2.2648549702353193e-14,True
+Original 630 stages: ci_high,1.709743457922741e-14,True
+Original 630 stages: p_raw,3.341771304121721e-14,True
+Original 630 stages: n,0.0,True
+Original 630 stages: beta_per_doubling,2.398081733190338e-14,True
+Original 126 joint models: p_any_stage,3.091971123581061e-14,True
+Original 126 joint models: p_stage_difference,4.707345624410664e-14,True
+Original 126 joint models: avg_beta,3.9968028886505635e-15,True
+Original 126 joint models: avg_ci_low,3.774758283725532e-15,True
+Original 126 joint models: avg_ci_high,3.9968028886505635e-15,True
+Original 126 joint models: p_avg,7.66053886991358e-15,True

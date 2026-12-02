@@ -1,0 +1,23 @@
+folder,script,analysis,result_location
+original_submission,characteristics.py,Participant characteristics and milk concentration summaries,Table 1 and Table S1
+original_submission,characteristics.py,Spearman correlations and 14-characteristic regressions,Figure 1 and supplementary characteristic results
+original_submission,run_original.py,Original stage and multiple-informant milk models,Original Figure 2 and Table 2
+original_submission,prepare_microbiome.py,Bacterial ASV and taxon filtering,Microbiota analysis inputs
+original_submission,alpha_diversity.R,Observed ASVs and Shannon and Simpson indices,Microbiota diversity inputs
+original_submission,alpha_rcs.py,Model 2 alpha-diversity splines,Figure 3A and supplementary spline results
+original_submission,run_original.py,Original milk-alpha multiple-informant models,Original Figure 3B and supplementary alpha models
+original_submission,bray_curtis.py,Bray-Curtis outcome and milk association tests,Supplementary Data S1 Bray_outcomes and Bray_milk
+original_submission,ancombc2.R,Continuous and grouped genus and family associations and pseudocount fits,Supplementary taxon results
+revision,run_revision.py,Common log2 scale for stage estimates and stage differences,Revised Figure 2 and Figure 3B and Table 2
+revision,run_revision.py,Matched-sample age- and sex-adjusted analysis,Supplementary Data S1 Milk_Model1_matched
+revision,run_revision.py,Formula and complementary-feeding sensitivity analysis,Supplementary Data S1 Milk_Model2_feeding
+revision,run_revision.py,Restriction to at least two sampled stages,Supplementary Data S1 Milk_Model2_repeated
+revision,run_revision.py,Within-secretor 2FL analysis,Supplementary Data S1 Milk_Model2_secretor
+revision,run_revision.py,Exclusion below analyte-specific LOQ,Supplementary Data S1 Milk_Model2_LOQ
+revision,run_revision.py,Sampling coverage and overlap and patterns,Table S4
+revision,run_revision.py,Feeding distribution,Table S5
+revision,run_revision.py,Assay method limits and low concentration counts,Table S6 and Supplementary Data S1
+revision,run_revision.py,Secretor classification consistency,Table S7
+revision,baseline_comparison.py,Included versus excluded baseline comparison,Table S8
+revision,documentation/Sequencing_controls_as_supplied.csv,Sequencing control output,Table S9
+revision,validate_results.py,Independent covariance and BH checks,Code verification

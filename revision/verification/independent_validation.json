@@ -1,0 +1,10 @@
+{
+  "stage_rows_independently_checked": 1500,
+  "joint_models_independently_checked": 300,
+  "max_abs_stage_beta_error": 1.0746958878371515e-13,
+  "max_abs_stage_SE_error": 4.263256414560601e-14,
+  "max_abs_joint_covariance_error": 7.531752999057062e-13,
+  "max_abs_joint_P_error": 8.43769498715119e-15,
+  "BH30_group_checks": 50,
+  "all_checks_passed": true
+}
